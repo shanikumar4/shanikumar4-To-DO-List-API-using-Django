@@ -1,5 +1,5 @@
 from django.urls import path
-from ToDoApp.views import signupview, loginview, logoutview , createtask, readtask, updatetask, deletetask
+from ToDoApp.views import signupview, loginview, logoutview , createtask, readtask, updatetask, deletetask, markToDone, readTaskStatus
 
 
 urlpatterns = [
@@ -10,5 +10,7 @@ urlpatterns = [
     path('readtask/', readtask),
     path('update/', updatetask),
     path('delete/', deletetask),
+    path('markToDone/', markToDone),
+    path('readTaskStatus/', readTaskStatus),
     
 ]
